@@ -8,6 +8,7 @@
   * [2.3  API](#api)
   * [2.4  Rules](#rules)
   * [2.5  Sample feeds](#samples)
+* [3 Organizations using this GTFS Realtime validator](#users)
 
 <a name="intro"/>
 
@@ -72,3 +73,17 @@ Here are some sample feeds you can use to test the current validation tool:
  * GTFS-rt
    * TripUpdates ([Protocol Buffer](http://api.tampa.onebusaway.org:8088/trip-updates), [Debug plain text](http://api.tampa.onebusaway.org:8088/trip-updates?debug))
     * VehiclePositions ([Protocol Buffer](http://api.tampa.onebusaway.org:8088/vehicle-positions), [Debug plain text](http://api.tampa.onebusaway.org:8088/vehicle-positions?debug))
+
+## 3 Organizations using this GTFS Realtime validator
+
+The vision for this project is to provide a shared language for GTFS stakeholders. By using the same validator, we can discuss data quality and data validity more efficiently, which leads to a global increase in GTFS data quality, which benefits everyone in the industry, and the public.
+
+Sharing publicly that your organization is using this validator not only will encourage others to do so and lead to more efficient collaboration, but it also makes the contributors here see the impact of their work.
+
+If your organization isn't on the list, [➡️ please fill out this form](https://forms.gle/fBNkeUKeoWxFS8yk7) to add it, many thanks!
+
+<a name="users"/>
+
+### List of organizations using this validator
+
+None are shared yet. Fill out the form to get yours added!
