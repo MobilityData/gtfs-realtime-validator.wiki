@@ -87,4 +87,5 @@ If your organization isn't on the list, [➡️ please fill out this form](https
 ### List of organizations using this validator
 
 - [California Integrated Travel Project (Cal-ITP)](https://www.calitp.org/)
+- [MENTZ GmbH](https://mentz.net/)
 - [Transport Data Gouv](https://transport.data.gouv.fr/)
